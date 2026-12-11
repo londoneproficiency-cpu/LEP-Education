@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>London English Proficiency (LEP) | Esto Quod Es</title>
+  <meta
+    name="description"
+    content="London English Proficiency (LEP) — An accredited CEFR-aligned English language qualification covering Grammar, Elocution, Essay, Vocabulary, and Presentation across Keystages 01 to 10."
+  />
+  <meta property="og:title" content="London English Proficiency (LEP)" />
+  <meta
+    property="og:description"
+    content="CEFR-aligned English proficiency qualification accredited by British Council UK and English UK, with WES World Education Service approval."
+  />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/jpeg" href="assets/images/lep-logo.jpg" />
+
+  <!-- Heritage Editorial Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <!-- Top Scroll Progress Bar -->
+  <div class="scroll-progress" aria-hidden="true">
+    <span class="scroll-progress__bar" id="scrollProgressBar"></span>
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container site-header__inner">
+      <a href="#top" class="brand" aria-label="London English Proficiency Home">
+        <span class="brand__crest-wrap">
+          <img src="assets/images/lep-logo.jpg" alt="London English Proficiency Crest" class="brand__crest" />
+        </span>
+        <span class="brand__text">
+          <span class="brand__title">London English Proficiency</span>
+          <span class="brand__motto">Esto Quod Es</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Primary Navigation">
+        <a href="#overview" class="nav__link">Overview</a>
+        <a href="#syllabus" class="nav__link">Five Pillars</a>
+        <a href="#framework" class="nav__link">CEFR &amp; Keystages</a>
+        <a href="#pathway" class="nav__link">Learners &amp; Schools</a>
+        <a href="#certification" class="nav__link">Accreditations</a>
+        <a href="#contact" class="nav__cta">Inquire Now</a>
+      </nav>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="mobileDrawer"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer__panel">
+      <div class="mobile-drawer__head">
+        <span class="brand__title">LEP Navigation</span>
+        <button class="mobile-drawer__close" id="navClose" type="button" aria-label="Close navigation menu">
+          &times;
+        </button>
+      </div>
+      <nav class="mobile-drawer__links" aria-label="Mobile Navigation">
+        <a href="#overview" class="mobile-link">Overview</a>
+        <a href="#syllabus" class="mobile-link">Five Pillars</a>
+        <a href="#framework" class="mobile-link">CEFR &amp; Keystages</a>
+        <a href="#pathway" class="mobile-link">Learners &amp; Schools</a>
+        <a href="#certification" class="mobile-link">Accreditations</a>
+        <a href="#contact" class="mobile-link mobile-link--cta">Submit an Inquiry</a>
+      </nav>
+      <div class="mobile-drawer__meta">
+        <a href="tel:+94741373995">+94 74 137 3995</a>
+        <a href="mailto:lep@spinnaker.lk">lep@spinnaker.lk</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero__backdrop" aria-hidden="true">
+        <div class="hero__grid"></div>
+        <div class="hero__orb hero__orb--navy"></div>
+        <div class="hero__orb hero__orb--crimson"></div>
+      </div>
+
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <div class="eyebrow hero-stagger">
+            <span class="eyebrow__dot"></span>
+            <span>CEFR-Aligned Qualification &bull; Keystages 01–10</span>
+          </div>
+
+          <h1 class="hero__title hero-stagger">
+            Foundational Mastery in
+            <span class="text-crimson">London English Proficiency</span>
+          </h1>
+
+          <p class="hero__lead hero-stagger">
+            An enhanced, structured learning mechanism crafted to nurture English fluency from a learner’s very first step—combining basic grammar, elocution, essay, vocabulary, and live presentation under internationally recognised British accreditation.
+          </p>
+
+          <div class="hero__actions hero-stagger">
+            <a href="#contact" class="btn btn--primary">
+              <span>Request Examination Details</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="#framework" class="btn btn--secondary">Explore CEFR Keystages</a>
+          </div>
+
+          <div class="hero__trust hero-stagger">
+            <div class="trust-pill">
+              <span class="trust-pill__label">Accredited By</span>
+              <span class="trust-pill__val">British Council UK &amp; English UK</span>
+            </div>
+            <div class="trust-pill">
+              <span class="trust-pill__label">Approved By</span>
+              <span class="trust-pill__val">WES World Education Service</span>
+            </div>
+            <div class="trust-pill">
+              <span class="trust-pill__label">Qualification Levels</span>
+              <span class="trust-pill__val">CEFR A1 through B2</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__crest-stage hero-crest">
+          <div class="crest-medallion">
+            <div class="crest-medallion__ring crest-medallion__ring--outer" aria-hidden="true"></div>
+            <div class="crest-medallion__ring crest-medallion__ring--inner" aria-hidden="true"></div>
+            <div class="crest-medallion__card">
+              <img
+                src="assets/images/lep-logo.jpg"
+                alt="Official London English Proficiency Coat of Arms — Esto Quod Es"
+                class="crest-medallion__img"
+              />
+              <div class="crest-medallion__caption">
+                <span class="crest-medallion__latin">ESTO QUOD ES</span>
+                <span class="crest-medallion__sub">Official Qualification Crest</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Subtle Accreditation Ribbon Bar -->
+      <div class="hero-strip">
+        <div class="container hero-strip__inner">
+          <span class="hero-strip__label">Recognised Academic Standards</span>
+          <div class="hero-strip__items">
+            <span>Spinnaker School of English</span>
+            <span class="sep" aria-hidden="true">&bull;</span>
+            <span>British Council Accredited</span>
+            <span class="sep" aria-hidden="true">&bull;</span>
+            <span>English UK</span>
+            <span class="sep" aria-hidden="true">&bull;</span>
+            <span>WES Approved Certification</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Overview Section -->
+    <section class="section section--tinted" id="overview">
+      <div class="container">
+        <div class="overview-grid">
+          <div class="overview-grid__intro reveal-up">
+            <p class="section-tag">Academic Philosophy</p>
+            <h2 class="section-title">Designed from the Beginning of Every Learner’s Journey</h2>
+            <p class="section-lead">
+              London English Proficiency is built to develop the English skills of a non-speaker from day one, giving both students and educators a clear, rewarding framework.
+            </p>
+          </div>
+
+          <div class="overview-grid__cards">
+            <article class="feature-card reveal-up">
+              <div class="feature-card__num">01</div>
+              <h3 class="feature-card__title">Early-Stage Holistic Fluency</h3>
+              <p class="feature-card__desc">
+                Creates an enhanced learning mechanism for students to gain balanced, foundational command across written, spoken, and expressive areas of the English language.
+              </p>
+            </article>
+
+            <article class="feature-card reveal-up">
+              <div class="feature-card__num">02</div>
+              <h3 class="feature-card__title">Accessible to Learn &amp; Teach</h3>
+              <p class="feature-card__desc">
+                Contains a carefully sequenced syllabus made easy for students to absorb and straightforward for teachers to instruct—delivering the finest learning and teaching experience.
+              </p>
+            </article>
+
+            <article class="feature-card reveal-up">
+              <div class="feature-card__num">03</div>
+              <h3 class="feature-card__title">Structured Ten-Stage Progression</h3>
+              <p class="feature-card__desc">
+                Bridges ten progressive Keystages directly into internationally benchmarked CEFR A1, A2, B1, and B2 qualifications with accredited UK certification.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Five Key Areas / Syllabus Section -->
+    <section class="section" id="syllabus">
+      <div class="container">
+        <div class="section-head reveal-up">
+          <p class="section-tag">Core Syllabus Pillars</p>
+          <h2 class="section-title">Five Fundamental Areas of English Mastery</h2>
+          <p class="section-subtitle">
+            Every Keystage integrates five essential disciplines that cultivate precision, imagination, pronunciation, and confident public speaking. Select any pillar below to explore its role in the LEP examination.
+          </p>
+        </div>
+
+        <div class="pillars-layout">
+          <div class="pillars-grid" role="tablist" aria-label="LEP Syllabus Key Areas">
+            <button
+              class="pillar-card is-active reveal-up"
+              type="button"
+              role="tab"
+              aria-selected="true"
+              data-pillar="grammar"
+            >
+              <div class="pillar-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke-linecap="round" />
+                  <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+                  <path d="M8 7h8M8 11h6" stroke-linecap="round" />
+                </svg>
+              </div>
+              <div class="pillar-card__body">
+                <span class="pillar-card__index">Pillar 01</span>
+                <h3 class="pillar-card__title">Grammar</h3>
+                <p class="pillar-card__short">Helps communication and improves fluency in speech and writing.</p>
+              </div>
+            </button>
+
+            <button
+              class="pillar-card reveal-up"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-pillar="elocution"
+            >
+              <div class="pillar-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z" />
+                  <path d="M19 10v2a7 7 0 0 1-14 0v-2" stroke-linecap="round" />
+                  <path d="M12 19v3M8 22h8" stroke-linecap="round" />
+                </svg>
+              </div>
+              <div class="pillar-card__body">
+                <span class="pillar-card__index">Pillar 02</span>
+                <h3 class="pillar-card__title">Elocution</h3>
+                <p class="pillar-card__short">Divided into poem and speech to refine pronunciation and speaking.</p>
+              </div>
+            </button>
+
+            <button
+              class="pillar-card reveal-up"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-pillar="essay"
+            >
+              <div class="pillar-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M12 20h9" stroke-linecap="round" />
+                  <path d="M16.5 3.5a2.12 2.12 0 1 1 3 3L7 19l-4 1 1-4L16.5 3.5z" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div class="pillar-card__body">
+                <span class="pillar-card__index">Pillar 03</span>
+                <h3 class="pillar-card__title">Essay</h3>
+                <p class="pillar-card__short">Encourages imagination and strengthens structured writing skills.</p>
+              </div>
+            </button>
+
+            <button
+              class="pillar-card reveal-up"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-pillar="vocabulary"
+            >
+              <div class="pillar-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <circle cx="11" cy="11" r="7" />
+                  <path d="M21 21l-4.35-4.35" stroke-linecap="round" />
+                  <path d="M11 8v6M8 11h6" stroke-linecap="round" />
+                </svg>
+              </div>
+              <div class="pillar-card__body">
+                <span class="pillar-card__index">Pillar 04</span>
+                <h3 class="pillar-card__title">Vocabulary</h3>
+                <p class="pillar-card__short">Develops vital awareness, precision, and understanding of words.</p>
+              </div>
+            </button>
+
+            <button
+              class="pillar-card reveal-up"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-pillar="presentation"
+            >
+              <div class="pillar-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="3" y="4" width="18" height="12" rx="2" />
+                  <path d="M8 20h8M12 16v4" stroke-linecap="round" />
+                  <path d="M7 9h5M7 12h10" stroke-linecap="round" />
+                </svg>
+              </div>
+              <div class="pillar-card__body">
+                <span class="pillar-card__index">Pillar 05</span>
+                <h3 class="pillar-card__title">Presentation</h3>
+                <p class="pillar-card__short">Builds confidence delivering speeches before a live audience.</p>
+              </div>
+            </button>
+          </div>
+
+          <!-- Interactive Pillar Detail Panel -->
+          <aside class="pillar-spotlight reveal-up" id="pillarSpotlight" aria-live="polite">
+            <div class="pillar-spotlight__badge" id="pillarBadge">Pillar 01 &bull; Core Foundation</div>
+            <h3 class="pillar-spotlight__title" id="pillarTitle">Grammar</h3>
+            <p class="pillar-spotlight__lead" id="pillarSummary">
+              Grammar helps communication and improves fluency in both speech and writing, giving early learners dependable building blocks for accurate expression.
+            </p>
+            <div class="pillar-spotlight__blocks">
+              <div class="spotlight-box">
+                <h4>For the Student</h4>
+                <p id="pillarStudent">
+                  Transforms sentence construction from guesswork into natural fluency—supporting every spoken response and written composition.
+                </p>
+              </div>
+              <div class="spotlight-box">
+                <h4>In the Examination</h4>
+                <p id="pillarExam">
+                  Assessed progressively from basic sentence patterns in Keystage 01 up to complex structures across Keystage 10.
+                </p>
+              </div>
+            </div>
+            <div class="pillar-spotlight__tags" id="pillarTags">
+              <span>Fluency in Speech</span>
+              <span>Accurate Writing</span>
+              <span>Early-Stage Clarity</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- CEFR Hierarchical Structure & Keystages -->
+    <section class="section section--navy" id="framework">
+      <div class="container">
+        <div class="section-head section-head--light reveal-up">
+          <p class="section-tag section-tag--gold">Hierarchical Academic Framework</p>
+          <h2 class="section-title">CEFR Alignment &amp; LEP Keystages 01–10</h2>
+          <p class="section-subtitle">
+            Aligned with the Common European Framework of Reference for Languages (CEFR), LEP maps ten structured Keystages cleanly to international proficiency bands from A1 to B2.
+          </p>
+        </div>
+
+        <div class="framework-grid">
+          <!-- Animated CEFR Bar Chart (Mirrors Reference Document Chart) -->
+          <div class="cefr-chart-card reveal-up">
+            <div class="cefr-chart-card__head">
+              <div>
+                <h3>CEFR Reference Hierarchy</h3>
+                <p>Common European Framework of Reference for Languages (Levels 1–6)</p>
+              </div>
+              <span class="chart-legend">
+                <i class="legend-swatch legend-swatch--lep"></i> LEP Keystages 01–10 (A1–B2)
+                <i class="legend-swatch legend-swatch--ref"></i> Upper CEFR Scale (C1–C2)
+              </span>
+            </div>
+
+            <div class="cefr-chart" id="cefrChart" role="img" aria-label="CEFR academic hierarchy chart from A1 to C2">
+              <div class="cefr-chart__y-axis" aria-hidden="true">
+                <span>7</span><span>6</span><span>5</span><span>4</span><span>3</span><span>2</span><span>1</span><span>0</span>
+              </div>
+              <div class="cefr-chart__bars">
+                <button type="button" class="cefr-bar is-lep is-selected" data-cefr="A1">
+                  <span class="cefr-bar__track">
+                    <span class="cefr-bar__fill" data-level="1">
+                      <span class="cefr-bar__tooltip">KS 01–03</span>
+                    </span>
+                  </span>
+                  <span class="cefr-bar__label">A1</span>
+                </button>
+
+                <button type="button" class="cefr-bar is-lep" data-cefr="A2">
+                  <span class="cefr-bar__track">
+                    <span class="cefr-bar__fill" data-level="2">
+                      <span class="cefr-bar__tooltip">KS 04–06</span>
+                    </span>
+                  </span>
+                  <span class="cefr-bar__label">A2</span>
+                </button>
+
+                <button type="button" class="cefr-bar is-lep" data-cefr="B1">
+                  <span class="cefr-bar__track">
+                    <span class="cefr-bar__fill" data-level="3">
+                      <span class="cefr-bar__tooltip">KS 07–08</span>
+                    </span>
+                  </span>
+                  <span class="cefr-bar__label">B1</span>
+                </button>
+
+                <button type="button" class="cefr-bar is-lep" data-cefr="B2">
+                  <span class="cefr-bar__track">
+                    <span class="cefr-bar__fill" data-level="4">
+                      <span class="cefr-bar__tooltip">KS 09–10</span>
+                    </span>
+                  </span>
+                  <span class="cefr-bar__label">B2</span>
+                </button>
+
+                <div class="cefr-bar is-upper" aria-label="CEFR C1 Reference Level">
+                  <span class="cefr-bar__track">
+                    <span class="cefr-bar__fill" data-level="5"></span>
+                  </span>
+                  <span class="cefr-bar__label">C1</span>
+                </div>
+
+                <div class="cefr-bar is-upper" aria-label="CEFR C2 Reference Level">
+                  <span class="cefr-bar__track">
+                    <span class="cefr-bar__fill" data-level="6"></span>
+                  </span>
+                  <span class="cefr-bar__label">C2</span>
+                </div>
+              </div>
+            </div>
+
+            <p class="cefr-chart-card__note">
+              Click A1, A2, B1, or B2 in the chart or select a qualification band on the right to inspect its corresponding LEP Keystages.
+            </p>
+          </div>
+
+          <!-- Interactive Keystage Bracket Mapping -->
+          <div class="keystage-panel reveal-up">
+            <div class="keystage-tabs" role="tablist" aria-label="CEFR Qualification Bands">
+              <button type="button" class="ks-tab is-active" data-cefr="A1" role="tab" aria-selected="true">
+                <span class="ks-tab__code">CEFR A1</span>
+                <span class="ks-tab__range">Keystages 01–03</span>
+              </button>
+              <button type="button" class="ks-tab" data-cefr="A2" role="tab" aria-selected="false">
+                <span class="ks-tab__code">CEFR A2</span>
+                <span class="ks-tab__range">Keystages 04–06</span>
+              </button>
+              <button type="button" class="ks-tab" data-cefr="B1" role="tab" aria-selected="false">
+                <span class="ks-tab__code">CEFR B1</span>
+                <span class="ks-tab__range">Keystages 07–08</span>
+              </button>
+              <button type="button" class="ks-tab" data-cefr="B2" role="tab" aria-selected="false">
+                <span class="ks-tab__code">CEFR B2</span>
+                <span class="ks-tab__range">Keystages 09–10</span>
+              </button>
+            </div>
+
+            <div class="keystage-detail" id="keystageDetail" aria-live="polite">
+              <div class="keystage-detail__header">
+                <span class="keystage-detail__badge" id="ksBadge">CEFR A1 Qualification</span>
+                <h3 id="ksHeading">Foundation &amp; Early Beginner Stages</h3>
+                <p id="ksDescription">
+                  Designed for non-speakers at the start of their English journey, introducing core grammar, foundational vocabulary, short poems, and confident early speech.
+                </p>
+              </div>
+
+              <div class="keystage-nodes" id="ksNodes">
+                <div class="ks-node">
+                  <span class="ks-node__num">Keystage 01</span>
+                  <span class="ks-node__desc">First steps in phonics, everyday vocabulary, simple sentence formation, and guided recitation.</span>
+                </div>
+                <div class="ks-node">
+                  <span class="ks-node__num">Keystage 02</span>
+                  <span class="ks-node__desc">Expanding basic grammar fluency, expressive poem delivery, and short descriptive sentences.</span>
+                </div>
+                <div class="ks-node">
+                  <span class="ks-node__num">Keystage 03</span>
+                  <span class="ks-node__desc">Consolidating A1 readiness with short essays, structured elocution, and introductory presentations.</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Complete 10-Keystage At-a-Glance Bracket -->
+            <div class="bracket-summary">
+              <div class="bracket-row">
+                <span class="bracket-stages">Keystage 01 &bull; 02 &bull; 03</span>
+                <span class="bracket-arrow" aria-hidden="true">&rarr;</span>
+                <strong>CEFR A1 Qualification</strong>
+              </div>
+              <div class="bracket-row">
+                <span class="bracket-stages">Keystage 04 &bull; 05 &bull; 06</span>
+                <span class="bracket-arrow" aria-hidden="true">&rarr;</span>
+                <strong>CEFR A2 Qualification</strong>
+              </div>
+              <div class="bracket-row">
+                <span class="bracket-stages">Keystage 07 &bull; 08</span>
+                <span class="bracket-arrow" aria-hidden="true">&rarr;</span>
+                <strong>CEFR B1 Qualification</strong>
+              </div>
+              <div class="bracket-row">
+                <span class="bracket-stages">Keystage 09 &bull; 10</span>
+                <span class="bracket-arrow" aria-hidden="true">&rarr;</span>
+                <strong>CEFR B2 Qualification</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dual Audience Section: Students/Parents & Partner Schools/Teachers -->
+    <section class="section" id="pathway">
+      <div class="container">
+        <div class="section-head reveal-up">
+          <p class="section-tag">Who LEP Serves</p>
+          <h2 class="section-title">Built for Learners &amp; Designed for Educators</h2>
+          <p class="section-subtitle">
+            Whether guiding a child from their very first English words or equipping an institution with a ready-to-teach accredited curriculum, LEP supports every step.
+          </p>
+        </div>
+
+        <div class="audience-switcher reveal-up">
+          <button type="button" class="audience-btn is-active" data-audience="all">View Both Pathways</button>
+          <button type="button" class="audience-btn" data-audience="learners">Students &amp; Parents</button>
+          <button type="button" class="audience-btn" data-audience="schools">Partner Schools &amp; Teachers</button>
+        </div>
+
+        <div class="audience-grid" id="audienceGrid">
+          <article class="audience-card reveal-up" data-role="learners">
+            <div class="audience-card__top">
+              <span class="audience-card__tag">For Students &amp; Parents</span>
+              <h3>From Non-Speaker to Confident Speaker</h3>
+              <p>
+                LEP removes intimidation for beginners by breaking English mastery into clear Keystages that build real-world speaking, writing, and stage confidence.
+              </p>
+            </div>
+            <ul class="audience-list">
+              <li>
+                <strong>Gentle Start for Beginners:</strong> Tailored specifically to develop the English skills of non-speakers from the very beginning.
+              </li>
+              <li>
+                <strong>Live Audience Confidence:</strong> Through Elocution (poem &amp; speech) and Presentation, learners gain poise speaking in front of others.
+              </li>
+              <li>
+                <strong>Creative &amp; Accurate Expression:</strong> Balances disciplined grammar and vocabulary awareness with imaginative essay writing.
+              </li>
+              <li>
+                <strong>Globally Recognised Credential:</strong> Earn certificates backed by British Council UK, English UK, and WES World Education Service approval.
+              </li>
+            </ul>
+            <a href="#contact" class="audience-card__link" data-prefill="Student / Parent">
+              Inquire as a Student or Parent &rarr;
+            </a>
+          </article>
+
+          <article class="audience-card audience-card--accent reveal-up" data-role="schools">
+            <div class="audience-card__top">
+              <span class="audience-card__tag">For Schools, Teachers &amp; Centres</span>
+              <h3>Effortless Delivery, Accredited Standards</h3>
+              <p>
+                Crafted so teachers can instruct with clarity and confidence, LEP offers academies and schools an internationally mapped qualification pathway.
+              </p>
+            </div>
+            <ul class="audience-list">
+              <li>
+                <strong>Easy-to-Teach Syllabus:</strong> Every Keystage is organised into five clear modules—Grammar, Elocution, Essay, Vocabulary, and Presentation.
+              </li>
+              <li>
+                <strong>Benchmarkable Milestones:</strong> Ten distinct Keystages map transparently to CEFR A1, A2, B1, and B2 outcomes.
+              </li>
+              <li>
+                <strong>Superior Classroom Experience:</strong> Structured for optimal teaching flow and measurable student engagement at each stage.
+              </li>
+              <li>
+                <strong>Prestigious Institutional Association:</strong> Align your centre with Spinnaker School of English, British Council UK, and English UK accreditation.
+              </li>
+            </ul>
+            <a href="#contact" class="audience-card__link" data-prefill="Partner School / Teacher">
+              Partner as a School or Teacher &rarr;
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certification & Accreditation Section -->
+    <section class="section section--tinted" id="certification">
+      <div class="container">
+        <div class="cert-layout">
+          <div class="cert-content reveal-up">
+            <p class="section-tag">Official Recognition</p>
+            <h2 class="section-title">Accredited Certification with Global Standing</h2>
+            <p class="cert-lead">
+              Upon completion of the qualification, the official LEP certificate is issued with the accreditation of the <strong>British Council UK</strong> and <strong>English UK</strong>, with the approval of the <strong>WES (World Education Service)</strong>.
+            </p>
+
+            <div class="accreditation-grid">
+              <div class="accred-item">
+                <h3>British Council UK</h3>
+                <p>Accredited by the British Council for the teaching of English.</p>
+              </div>
+              <div class="accred-item">
+                <h3>English UK</h3>
+                <p>Recognised under the national association of accredited English language centres.</p>
+              </div>
+              <div class="accred-item">
+                <h3>Spinnaker School of English</h3>
+                <p>Delivered in institutional partnership with Spinnaker School of English.</p>
+              </div>
+              <div class="accred-item">
+                <h3>WES World Education Service</h3>
+                <p>Certificates issued upon completion carry WES approval.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="cert-showcase reveal-up">
+            <div class="cert-plaque">
+              <div class="cert-plaque__seal">
+                <img src="assets/images/lep-logo.jpg" alt="LEP Coat of Arms Seal" />
+              </div>
+              <p class="cert-plaque__title">London English Proficiency</p>
+              <p class="cert-plaque__motto">ESTO QUOD ES</p>
+              <p class="cert-plaque__statement">
+                Certificate issued with the accreditation of the British Council UK and English UK upon completion with the approval of the WES World Education Service.
+              </p>
+              <div class="cert-plaque__logos">
+                <img
+                  src="assets/images/lep-accreditations.png"
+                  alt="Accreditations: Spinnaker School of English, Accredited by the British Council for the teaching of English, and English UK"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Interactive Inquiry Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-info reveal-up">
+            <p class="section-tag">Connect With LEP</p>
+            <h2 class="section-title">Examination &amp; Registration Inquiries</h2>
+            <p class="section-subtitle">
+              Reach our academic coordination desk for syllabus guidance, Keystage placement, student registration, or school partnership details.
+            </p>
+
+            <div class="contact-cards">
+              <a href="tel:+94741373995" class="contact-card">
+                <div class="contact-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+                  </svg>
+                </div>
+                <div>
+                  <span class="contact-card__label">Telephone</span>
+                  <strong class="contact-card__value">+94 74 137 3995</strong>
+                </div>
+              </a>
+
+              <a href="mailto:lep@spinnaker.lk" class="contact-card">
+                <div class="contact-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <rect x="2" y="4" width="20" height="16" rx="2" />
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                  </svg>
+                </div>
+                <div>
+                  <span class="contact-card__label">Email Address</span>
+                  <strong class="contact-card__value">lep@spinnaker.lk</strong>
+                </div>
+              </a>
+
+              <a
+                href="https://share.google/YZ9Yfd8RUVEWF4u5b"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-card"
+              >
+                <div class="contact-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                </div>
+                <div>
+                  <span class="contact-card__label">Location</span>
+                  <strong class="contact-card__value">Open Centre Location on Google Maps &nearr;</strong>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-form-wrap reveal-up">
+            <form class="inquiry-form" id="inquiryForm" novalidate>
+              <h3>Send an Academic Inquiry</h3>
+              <p class="inquiry-form__sub">
+                Complete the form below to compose a pre-formatted email or WhatsApp message directly to the LEP team.
+              </p>
+
+              <div class="form-row form-row--two">
+                <div class="form-field">
+                  <label for="inqName">Full Name</label>
+                  <input type="text" id="inqName" name="name" placeholder="Your name" required />
+                </div>
+                <div class="form-field">
+                  <label for="inqRole">I am inquiring as a</label>
+                  <select id="inqRole" name="role">
+                    <option value="Student / Parent">Student / Parent</option>
+                    <option value="Partner School / Teacher">Partner School / Teacher</option>
+                    <option value="Examination Centre">Examination Centre</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-row form-row--two">
+                <div class="form-field">
+                  <label for="inqEmail">Email Address</label>
+                  <input type="email" id="inqEmail" name="email" placeholder="name@example.com" required />
+                </div>
+                <div class="form-field">
+                  <label for="inqLevel">Qualification / Keystage Interest</label>
+                  <select id="inqLevel" name="level">
+                    <option value="General LEP Syllabus Inquiry">General LEP Syllabus Inquiry</option>
+                    <option value="CEFR A1 (Keystages 01–03)">CEFR A1 (Keystages 01–03)</option>
+                    <option value="CEFR A2 (Keystages 04–06)">CEFR A2 (Keystages 04–06)</option>
+                    <option value="CEFR B1 (Keystages 07–08)">CEFR B1 (Keystages 07–08)</option>
+                    <option value="CEFR B2 (Keystages 09–10)">CEFR B2 (Keystages 09–10)</option>
+                    <option value="School / Teacher Accreditation">School / Teacher Accreditation</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="inqMessage">Message</label>
+                <textarea
+                  id="inqMessage"
+                  name="message"
+                  rows="4"
+                  placeholder="Share your questions regarding the LEP syllabus, Keystages, or examination schedules..."
+                  required
+                ></textarea>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn--primary btn--full">Prepare Email Inquiry</button>
+                <button type="button" class="btn btn--whatsapp" id="whatsappBtn">
+                  Send via WhatsApp
+                </button>
+              </div>
+
+              <div class="form-feedback" id="formFeedback" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="site-footer__brand">
+        <div class="footer-crest-badge">
+          <img src="assets/images/lep-logo.jpg" alt="London English Proficiency Crest" />
+        </div>
+        <div>
+          <strong>London English Proficiency (LEP)</strong>
+          <p class="footer-motto">Esto Quod Es</p>
+        </div>
+      </div>
+
+      <div class="site-footer__links">
+        <a href="#overview">Overview</a>
+        <a href="#syllabus">Five Pillars</a>
+        <a href="#framework">CEFR &amp; Keystages</a>
+        <a href="#certification">Accreditations</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="site-footer__meta">
+        <span>+94 74 137 3995 &bull; lep@spinnaker.lk</span>
+        <span>&copy; <span id="yearNow"></span> London English Proficiency. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- GSAP & ScrollTrigger via CDN (progressive enhancement; site works even without CDN) -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="scripts/main.js" defer></script>
+</body>
+</html>
